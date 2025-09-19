@@ -43,3 +43,8 @@ class NetworkFailure extends Failure {
 class ValidationFailure extends Failure {
   const ValidationFailure({String? message}) : super(message);
 }
+
+// 스토리지 관련 에러
+class StorageFailure extends Failure {
+  const StorageFailure({String? message}) : super(message);
+}

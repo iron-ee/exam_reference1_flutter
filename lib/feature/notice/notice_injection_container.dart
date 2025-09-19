@@ -24,7 +24,6 @@ void initNoticeDI() {
   sl.registerLazySingleton<NoticeRepository>(() => NoticeRepositoryImpl(sl()));
 
   /// Domain - UseCase
-
   sl.registerFactory(() => GetNoticesUseCase(sl()));
   sl.registerFactory(() => GetNoticeDetailUseCase(sl()));
   sl.registerFactory(() => SetNoticeReadUseCase(sl()));
