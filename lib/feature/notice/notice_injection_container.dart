@@ -18,7 +18,7 @@ void initNoticeDI() {
   /// 위의 코드랑 아래 코드의 동작은 똑같음 아래처럼 타입 추론해서 사용할 수 있음
   sl.registerLazySingleton(() => NoticeDataSource());
 
-  /// Data - Repository
+  /// Data <-> Domain - Repository
   /// sl.registerLazySingleton<NoticeRepository>(() => NoticeRepositoryImpl(sl<NoticeDataSource>()));
   /// 위의 코드랑 아래랑 동작은 동일
   sl.registerLazySingleton<NoticeRepository>(() => NoticeRepositoryImpl(sl()));

@@ -1,20 +1,7 @@
-sealed class Result<E, V> {
-  const Result();
-  T fold<T>(T Function(E l) left, T Function(V r) right);
-}
+import 'package:dartz/dartz.dart';
+import 'package:reference1/core/error/failures.dart';
 
-class Err<E, V> extends Result<E, V> {
-  final E error;
-  const Err(this.error);
+typedef Result<T> = Future<Either<Failure, T>>;
 
-  @override
-  T fold<T>(T Function(E l) left, T Function(V r) right) => left(error);
-}
-
-class Ok<E, V> extends Result<E, V> {
-  final V value;
-  const Ok(this.value);
-
-  @override
-  T fold<T>(T Function(E l) left, T Function(V r) right) => right(value);
-}
+Either<Failure, T> ok<T>(T value) => Right(value);
+Either<Failure, T> err<T>(Failure failure) => Left(failure);

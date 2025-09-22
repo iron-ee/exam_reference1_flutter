@@ -17,6 +17,7 @@ class App extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Exam BLoC Irone',
       home: const TodoMainScreen(),
+      // home: const ShopMainScreen(),
     );
   }
 }
