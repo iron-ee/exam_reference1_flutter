@@ -12,10 +12,12 @@ class NoticeDataSource {
   final _baseUrl = 'url';
 
   void _initDio() {
-    _dio = Dio(BaseOptions(
-      baseUrl: _baseUrl,
-      headers: {'Content-Type': 'application/json'},
-    ));
+    _dio = Dio(
+      BaseOptions(
+        baseUrl: _baseUrl,
+        headers: {'Content-Type': 'application/json'},
+      ),
+    );
   }
 
   Future<LocalizedLanguageModel> getNotices() async {

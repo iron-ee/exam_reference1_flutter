@@ -1,4 +1,5 @@
 import 'package:get_it/get_it.dart';
+import 'package:reference1/feature/counter/counter_injection_container.dart';
 import 'package:reference1/feature/notice/notice_injection_container.dart';
 import 'package:reference1/feature/shop/shop_injection_container.dart';
 import 'package:reference1/feature/todo/todo_injection_container.dart';
@@ -7,6 +8,7 @@ import 'package:reference1/feature/todo/todo_injection_container.dart';
 final sl = GetIt.instance;
 
 Future<void> init() async {
+  initCounterDI();
   initTodoDI();
   initNoticeDI();
   initShopDI();

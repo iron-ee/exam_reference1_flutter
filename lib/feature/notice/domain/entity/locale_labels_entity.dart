@@ -68,7 +68,6 @@ class LocaleLabelsEntity with EquatableMixin {
   }
 }
 
-
 /// Mapper
 extension LocalizedLanguageMapper on LocalizedLanguageModel {
   LocaleLabelsEntity toEntity() {

@@ -82,7 +82,7 @@ class NoticeBloc extends Bloc<NoticeEvent, NoticeState> {
 
     /// Either의 fold 메소드를 사용해 성공/실패 로직을 분기
     result.fold(
-          (failure) {
+      (failure) {
         /// 실패 시 Error 상태 메시지 발행
         emit(
           NoticeDetailReadError(
@@ -90,7 +90,7 @@ class NoticeBloc extends Bloc<NoticeEvent, NoticeState> {
           ),
         );
       },
-          (result) {
+      (result) {
         /// 성공 시 Loaded 상태 발행
         emit(NoticeDetailReadLoaded());
       },
